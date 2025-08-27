@@ -1,0 +1,2 @@
+# Python_Django_Project
+django_develop_by_kun_saw_thu_ra
